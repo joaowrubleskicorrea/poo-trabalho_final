@@ -1,0 +1,19 @@
+{
+    "name": "POO Eventos",
+    "image": "mcr.microsoft.com/devcontainers/java:17-bookworm",
+    "features": {
+        "ghcr.io/devcontainers/features/java:1": {
+            "version": "none",
+            "installMaven": true
+        }
+    },
+    "forwardPorts": [8080],
+    "portsAttributes": {
+        "8080": {
+            "label": "Sistema de Eventos"
+        }
+    },
+    "containerEnv": {
+        "TZ": "America/Sao_Paulo"
+    }
+}

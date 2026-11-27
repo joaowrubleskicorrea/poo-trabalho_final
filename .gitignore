@@ -1,0 +1,8 @@
+/target/
+/node_modules/
+/frontend/generated/
+/src/main/frontend/generated/
+/vite.generated.ts
+/.npmrc
+/pnpmfile.js
+.DS_Store
